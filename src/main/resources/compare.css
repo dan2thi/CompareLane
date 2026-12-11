@@ -1,0 +1,68 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-background-color: #f3f6f5;
+    -fx-accent: #17695d;
+    -fx-focus-color: #17695d;
+}
+.label { -fx-text-fill: #223735; }
+.app-title {
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+    -fx-padding: 12px 16px;
+}
+.tab-pane .tab-header-background { -fx-background-color: #dce9e5; }
+.tab-pane .tab {
+    -fx-background-color: #e4eeeb;
+    -fx-background-radius: 5px 5px 0 0;
+    -fx-padding: 5px 12px;
+}
+.tab-pane .tab:selected { -fx-background-color: #ffffff; }
+.tab-pane .tab-label { -fx-text-fill: #17433d; }
+.comparison-pane { -fx-padding: 10px 12px 8px; }
+.comparison-toolbar { -fx-alignment: center-left; }
+.side-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 6px;
+    -fx-border-color: #cbdad6;
+    -fx-border-radius: 6px;
+    -fx-padding: 8px 10px;
+}
+.side-card > .label { -fx-font-weight: bold; }
+.side-card > .result-path {
+    -fx-font-weight: normal;
+    -fx-text-overrun: leading-ellipsis;
+    -fx-padding: 3px 0 0;
+}
+.comparison-status {
+    -fx-background-color: #e3eeea;
+    -fx-background-radius: 4px;
+    -fx-padding: 7px 10px;
+}
+.button, .text-field, .menu-button {
+    -fx-background-radius: 5px;
+    -fx-padding: 6px 10px;
+}
+.button, .menu-button { -fx-background-color: #e0ebe8; }
+.button:hover, .menu-button:hover { -fx-background-color: #cde0db; }
+.button.primary {
+    -fx-background-color: #17695d;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.button.primary:hover { -fx-background-color: #12584e; }
+.button:focused, .text-field:focused, .menu-button:focused {
+    -fx-border-color: #17695d;
+    -fx-border-radius: 5px;
+}
+.table-view { -fx-border-color: #cbdad6; }
+.table-view .column-header { -fx-background-color: #e7f0ee; }
+.table-view .column-header .label {
+    -fx-alignment: center-left;
+    -fx-padding: 7px;
+}
+.table-row-cell.different:filled { -fx-background: #fff0d3; }
+.table-row-cell.missing:filled { -fx-background: #e3edf9; }
+.table-row-cell.error:filled { -fx-background: #ffe7e8; }
+.table-row-cell:filled:selected { -fx-background: #17695d; }
+.line-table .table-cell { -fx-font-family: "Consolas"; }
